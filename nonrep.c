@@ -11,7 +11,8 @@ int nonrep(int arr[], int n){
 int main(){
     int n=sizeof(arr)/sizeof(arr[0]);
     printf("Enter the elements into the array:");
-    scanf("%d", &arr);
+    for(int i=0;i<=SIZE;i++){
+    scanf("%d", &arr[i]);}
     printf("Single non-repeating element: %d\n", nonrep(arr, n));
     return 0;
 }
