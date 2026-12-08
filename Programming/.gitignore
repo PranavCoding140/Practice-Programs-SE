@@ -9,3 +9,7 @@ Problem 8.c
 Problem 8.c
 *.zip
 oracleJdk-26/
+*.json
+vite.config.js
+/public/
+/assets/
