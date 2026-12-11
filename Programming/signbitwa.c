@@ -11,4 +11,5 @@ int main(){
     printf("Enter the second integer:");
     scanf("%d", &b);
     haveopp(a,b);
-    return 0;}
+    return 0;
+}
