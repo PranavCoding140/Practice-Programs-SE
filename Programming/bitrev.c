@@ -6,7 +6,7 @@ uint8_t bitrev(uint8_t a){
     uint8_t res=0;
     for(int i=0;i<8;i++){
         res<<=1;
-        res |= (a & 1U);
+        res |= (a & 1U);//flips the direction of all bits (in reading sense)
         a >>= 1;
     }
     printf("The number after bit reversal is %u\n", res);
