@@ -5,7 +5,7 @@ int main(){
 int V,E;
 printf("Enter the number of vertices:");
 scanf("%d", &V);
-printf("Enter the n umber of edges:");
+printf("Enter the number of edges:");
 scanf("%d", &E);
 int u[E],v[E],w[E];
 printf("Enter each edge in the format: u v weight \n");

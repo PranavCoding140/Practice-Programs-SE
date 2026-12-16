@@ -1,4 +1,4 @@
-//Program to reverse an array using pointers
+//Program to reverse an array using pointers. SEEN.
 #include<stdio.h>
 #define SIZE 10
 void swap(int* a, int* b){
